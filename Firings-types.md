@@ -14,3 +14,6 @@ The firing determine what kind of Statechange is processed. While the firing sta
 * 11: Ticket scanned
 * 12: Show over
 * 13: Ticket unblocked
+
+Special firing types:
+* 999: Faulty firing, used when the previous hash couldn't be found in v1
